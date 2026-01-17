@@ -1,0 +1,13 @@
+train: /content/drive/MyDrive/mask-detection/train/images
+val: /content/drive/MyDrive/mask-detection/val/images
+
+nc: 1
+names:
+  0: mask
+
+roboflow:
+  workspace: shahbaz-work
+  project: detecting-kmp94
+  version: 1
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/shahbaz-work/detecting-kmp94/dataset/1
